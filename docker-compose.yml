@@ -24,7 +24,7 @@ services:
     memswap_limit: 256m
     healthcheck:
       test: ["CMD", "suunto-mcp", "--healthcheck"]
-      interval: 30s
+      interval: 5m
       timeout: 5s
       retries: 3
       start_period: 10s
