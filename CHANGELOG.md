@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented here.
 
-## Unreleased
+## [0.2.0] - 2026-12-12
 
 ### Changed
 
@@ -10,6 +10,8 @@ All notable changes to this project will be documented here.
   stdio, Streamable HTTP, legacy SSE, webhook routes, and on-disk data formats.
 - Container builds use a multi-stage Rust build and a slim Debian runtime.
   Compose and Kubernetes limit the service to 256 MiB of memory.
+- Increased Docker Compose healthcheck interval from 30s to 5m to reduce idle
+  container overhead.
 
 ### Added
 
